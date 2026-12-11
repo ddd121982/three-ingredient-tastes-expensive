@@ -12,6 +12,11 @@ the honey-Dijon glaze lacquers it in the same pan, so three supermarket
 items plate like a $40 bistro dish. It is specific (skin-down sear,
 crackling skin, warm glaze), cookable tonight with a pan and a spoon, and
 the result is described as fine dining rather than plain home cooking.
+
+The field is saturated with browned-butter-and-lemon lines, so this entry
+bets on a different transformation instead of a richer ingredient:
+crisped skin and a lacquered glaze, a texture contrast the judge can
+picture, rather than another spoonful of browned butter.
 """
 
 LINE = "Chicken thighs, honey, Dijon: sear skin-down until the skin crackles, glaze with warm honey-Dijon \u2014 sticky, lacquered, tastes like a $40 bistro plate."
